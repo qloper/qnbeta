@@ -1,49 +1,29 @@
+
 {
-  "id": "https://qloper.github.io/quranbeta/",
+  "id": "/quranbeta/",
   "name": "القرآن المبين",
   "short_name": "القرآن المبين",
-  "description": "تطبيق القرآن المبين لقراءة واستماع القرآن الكريم برواية حفص عن عاصم.",
+  "description": "تطبيق القرآن المبين لقراءة واستماع القرآن الكريم برواية حفص عن عاصم",
   "lang": "ar",
   "dir": "rtl",
-  "start_url": "https://qloper.github.io/quranbeta/",
-  "scope": "https://qloper.github.io/quranbeta/",
+  "start_url": "/quranbeta/",
+  "scope": "/quranbeta/",
   "display": "standalone",
-  "display_override": [
-    "standalone",
-    "minimal-ui"
-  ],
   "orientation": "portrait",
   "background_color": "#00A3FF",
   "theme_color": "#00A3FF",
-  "categories": [
-    "books",
-    "education",
-    "lifestyle"
-  ],
   "icons": [
     {
-      "src": "./icons/icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icons/icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
-    },
-    {
-      "src": "./icons/icon-maskable-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "maskable"
-    },
-    {
-      "src": "./icons/icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
     }
   ]
 }
